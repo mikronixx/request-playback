@@ -7,3 +7,7 @@ line-length = 88
 [tool.bandit]
 # B101: assert_used - expected in test code, safe to skip
 skips = ["B101"]
+
+[tool.pip-tools]
+generate-hashes = true
+strip-extras = true
