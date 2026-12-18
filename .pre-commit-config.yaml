@@ -1,10 +1,12 @@
 minimum_pre_commit_version: "4.4.0"
+
 repos:
 -   repo: https://github.com/astral-sh/ruff-pre-commit
     rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
     hooks:
     -   id: ruff-check
     -   id: ruff-format
+
 -   repo: https://github.com/PyCQA/bandit
     rev: 92ae8b82fb422a639f0ed8d99e96cea769594e08  # frozen: 1.9.4
     hooks:
@@ -86,7 +88,7 @@ repos:
 -   repo: https://github.com/zizmorcore/zizmor-pre-commit
     rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
-    -   id: zizmor
+      - id: zizmor
 
 #-   repo: local
 #    hooks:
